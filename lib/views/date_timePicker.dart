@@ -50,7 +50,9 @@ class DateTimePickerScreen extends StatelessWidget {
                       borderRadius: BorderRadius.circular(12),
                     ),
                   ),
-                  onTap: () {},
+                  onTap: () {
+                       context.read<DateTimeCubit>().pickDropDate(context);
+                  },
                 ),
               ],
             ),

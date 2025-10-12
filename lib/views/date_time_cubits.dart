@@ -211,7 +211,7 @@ class DateTimeCubit extends Cubit<DateTimeState> {
 
   /// Pick only drop date (no time)
   Future<void> pickDropDate(BuildContext context) async {
-    final DateTime initialDate = state.pickupDateTime ?? DateTime.now();
+    final DateTime initialDate =  DateTime.now();
 
     final DateTime? pickedDate = await showDatePicker(
       context: context,
